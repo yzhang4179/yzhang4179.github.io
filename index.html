@@ -517,5 +517,8 @@
 <!-- Cloudflare Web Analytics -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"dfd2c067220c49289f32b4267a020497"}'></script>
 <!-- End Cloudflare Web Analytics -->
+<!-- Visitor log -->
+<script>navigator.sendBeacon('https://dark-bush-183e.yixinzh999.workers.dev/log', JSON.stringify({p: location.pathname, r: document.referrer}));</script>
+<!-- End Visitor log -->
 </body>
 </html>
